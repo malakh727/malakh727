@@ -6,7 +6,7 @@
 
 *where wing meets star — code, curiosity, and cosmos*
 
-[![Software Engineer](https://img.shields.io/badge/Software%20Engineer-Angular%20%26%20TypeScript-58a6ff?style=flat-square&labelColor=161b22)](https://wing-meets-star.vercel.app/)
+[![Software Engineer](https://img.shields.io/badge/Software%20Engineer-Angular%20%26%20TypeScript-58a6ff?style=flat-square&labelColor=161b22)](https://wing-meets-star.pages.dev/)
 [![MSc Student](https://img.shields.io/badge/MSc%20Student-Smart%20%26%20Secure%20Computer%20Engineering-bc8cff?style=flat-square&labelColor=161b22)](https://www.hu.edu.jo/)
 [![Researcher](https://img.shields.io/badge/Researcher-Conference%20%26%20Journal%20Work-39d353?style=flat-square&labelColor=161b22)](https://orcid.org/0009-0006-1038-8004)
 
@@ -97,11 +97,63 @@ My interests have gradually expanded beyond everyday software development into *
 
 ### 🔎 SEO Dashboard
 
-**Angular · TypeScript · Node.js · Technical SEO**
+**Angular · TypeScript · Cloudflare Workers · Technical SEO**
 
 A web-based SEO analysis tool for evaluating pages, metadata, Open Graph data, canonical URLs, accessibility signals, and other technical SEO factors.
 
-[→ Explore the repository](https://github.com/malakh727/seo-dashboard)
+[→ Live demo](https://seo-dashboard.malak-hasan727.workers.dev/) · [Repository](https://github.com/malakh727/seo-dashboard)
+
+</td>
+
+<td width="50%">
+
+### 💼 Jobbr
+
+**React · TypeScript · Vite · Tailwind CSS**
+
+A bilingual (English/Arabic, full RTL) job board that searches live remote listings, with bookmarks, a demo application flow, and light and dark themes.
+
+[→ Live demo](https://jobber-d35.pages.dev/) · [Repository](https://github.com/malakh727/jobber)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🚦 Traffic Sign CNN
+
+**Python · NumPy · Machine Learning**
+
+A convolutional neural network written from scratch, with no ML framework. Draw a traffic sign in the browser and watch the model classify it.
+
+[→ Live demo](https://cnn-sign-demo.pages.dev/) · [Repository](https://github.com/malakh727/cnn-predict-sign-direction)
+
+</td>
+
+<td width="50%">
+
+### 📚 Reading Tracker
+
+**React · Next.js · TypeScript**
+
+A personal reading application exploring modern React development, application state, and user experience.
+
+[→ Live demo](https://reading-tracker-6gf.pages.dev/) · [Repository](https://github.com/malakh727/reading-tracker)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🪐 Kepler Exoplanet Detection
+
+**Python · Jupyter · Data Science**
+
+A classical machine learning pipeline that looks for exoplanet host stars in NASA Kepler light curves.
+
+[→ View the notebook](https://github.com/malakh727/kepler-exoplanet-detection/blob/main/exoplanet_assignment.ipynb) · [Repository](https://github.com/malakh727/kepler-exoplanet-detection)
 
 </td>
 
@@ -113,25 +165,13 @@ A web-based SEO analysis tool for evaluating pages, metadata, Open Graph data, c
 
 A research project investigating vulnerabilities in AI-generated web code through an expanded test-case dataset and security analysis.
 
-[→ Explore the repository](https://github.com/malakh727/ai-code-security-study)
+[→ Read the paper](https://ieeexplore.ieee.org/document/11657834) · [Repository](https://github.com/malakh727/ai-code-security-study)
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
-
-### 📚 Reading Tracker
-
-**React · Next.js · TypeScript**
-
-A personal reading application exploring modern React development, application state, and user experience.
-
-[→ Explore the repository](https://github.com/malakh727/reading-tracker)
-
-</td>
-
-<td width="50%">
+<td colspan="2">
 
 ### 🌌 Wing Meets Star
 
@@ -139,7 +179,7 @@ A personal reading application exploring modern React development, application s
 
 My personal digital space — combining software, writing, curiosity, and the things I keep returning to.
 
-[→ Explore the repository](https://github.com/malakh727/wing-meets-star)
+[→ Visit the site](https://wing-meets-star.pages.dev/) · [Repository](https://github.com/malakh727/wing-meets-star)
 
 </td>
 </tr>
@@ -239,7 +279,7 @@ Following questions wherever they lead.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-wing--meets--star-0d1117?style=flat-square&logo=vercel&logoColor=white)](https://wing-meets-star.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-wing--meets--star-0d1117?style=flat-square&logo=cloudflarepages&logoColor=white)](https://wing-meets-star.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malak-hasan-2000/)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-1038-8004)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:malak.hasan727@gmail.com)
