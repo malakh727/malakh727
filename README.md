@@ -111,7 +111,7 @@ A web-based SEO analysis tool for evaluating pages, metadata, Open Graph data, c
 
 **React · TypeScript · Vite · Tailwind CSS**
 
-A bilingual (English/Arabic, full RTL) job board that searches live remote listings, with bookmarks, a demo application flow, and light and dark themes.
+A bilingual (English/Arabic, full RTL) job board for remote roles, built on the Himalayas jobs API, with bookmarks, a demo application flow, and light and dark themes.
 
 [→ Live demo](https://jobber-d35.pages.dev/) · [Repository](https://github.com/malakh727/jobber)
 
